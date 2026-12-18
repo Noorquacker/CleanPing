@@ -89,12 +89,6 @@ public class CleanPing extends Plugin {
 
 		bungeeLibraryManager.loadLibrary(yaml);
 
-		getLogger().info("\n§d   ___ _                 ___ _           \n" +
-				"  / __| |___ __ _ _ _   | _ (_)_ _  __ _ \n" +
-				" | (__| / -_) _` | ' \\  |  _/ | ' \\/ _` |\n" +
-				"  \\___|_\\___\\__,_|_||_| |_| |_|_||_\\__, |\n" +
-				"                                   |___/ \n");
-
 		getLogger().info("§7Loading §dconfiguration§7...");
 		loadFiles();
 		updateConfig();
